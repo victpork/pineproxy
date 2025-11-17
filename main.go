@@ -26,12 +26,6 @@ import (
 	"github.com/enetx/surf"
 )
 
-//go:embed cert/rootCA.pem
-var rootCACert []byte
-
-//go:embed cert/rootCA-key.pem
-var rootCAKey []byte
-
 func main() {
 	port, isPortSet := os.LookupEnv("PORT")
 	if !isPortSet {
